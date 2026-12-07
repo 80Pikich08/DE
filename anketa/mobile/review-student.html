@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Анкеты студентов · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="admin.html">Заявки</a>
+                                    <a href="review.html" aria-current="page">Анкеты студентов</a>
+                                                    <form action="#content" method="post" class="nav-logout" onsubmit="return false">
+                                                <button class="nav-logout-button" type="submit">Выйти</button>
+                    </form>
+                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+                <div class="page-heading">
+        <div><h1>Анна Соколова</h1><p class="muted">ИС-21</p></div>
+        <a class="button button-secondary" href="review.html">К списку анкет</a>
+    </div>
+    <div class="review-grid">
+                    <details class="panel review-item" open="">
+                <summary><strong>Личные данные</strong><span class="status reviewed">Проверено</span></summary>
+                <div class="details-body">
+                        <dl class="data-list">
+                    <div><dt>ФИО</dt><dd>Анна Соколова</dd></div>
+            <div><dt>Телефон</dt><dd>8(900)123-45-67</dd></div>
+            <div><dt>Электронная почта</dt><dd>anna@example.test</dd></div>
+                                        <div>
+                <dt>Дата рождения</dt>
+                <dd>14.02.2007</dd>
+            </div>
+                                <div>
+                <dt>Учебная группа</dt>
+                <dd>ИС-21</dd>
+            </div>
+                                <div>
+                <dt>СНИЛС</dt>
+                <dd>00000000101</dd>
+            </div>
+                                <div>
+                <dt>ИНН</dt>
+                <dd>000000000001</dd>
+            </div>
+                                <div>
+                <dt>Адрес регистрации</dt>
+                <dd>Учебная улица, 1</dd>
+            </div>
+            </dl>
+                                                                            <div class="comment-panel"><strong>Комментарий студента</strong><p>Спасибо, данные актуальны.</p></div>
+                                                <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="section" value="personal" style="">
+                                <div class="form-field">
+        <label for="personal-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="personal-curator_comment" name="curator_comment" maxlength="500" rows="3" style="">Личные данные сверены.</textarea>
+                            </div>
+                                <button class="button" type="submit">Сохранить проверку</button>
+                        </form>
+                                    </div>
+            </details>
+                    <details class="panel review-item">
+                <summary><strong>Паспорт</strong><span class="status filled">Заполнено</span></summary>
+                <div class="details-body">
+                        <dl class="data-list">
+                                        <div>
+                <dt>Паспортные данные</dt>
+                <dd>00 00 000001, выдан 15.03.2021, учебная запись</dd>
+            </div>
+            </dl>
+                                                                        <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="section" value="passport" style="">
+                                <div class="form-field">
+        <label for="passport-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="passport-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <button class="button" type="submit">Отметить «Проверено»</button>
+                        </form>
+                                    </div>
+            </details>
+                    <details class="panel review-item">
+                <summary><strong>Здоровье</strong><span class="status filled">Заполнено</span></summary>
+                <div class="details-body">
+                        <dl class="data-list">
+                                        <div>
+                <dt>Полис ОМС</dt>
+                <dd>0000000000000001</dd>
+            </div>
+                                <div>
+                <dt>Диагноз</dt>
+                <dd>Нет</dd>
+            </div>
+                                <div>
+                <dt>Группа инвалидности</dt>
+                <dd>Нет</dd>
+            </div>
+            </dl>
+                                                                        <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="section" value="health" style="">
+                                <div class="form-field">
+        <label for="health-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="health-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <button class="button" type="submit">Отметить «Проверено»</button>
+                        </form>
+                                    </div>
+            </details>
+                    <details class="panel review-item">
+                <summary><strong>Семья</strong><span class="status filled">Заполнено</span></summary>
+                <div class="details-body">
+                        <dl class="data-list">
+                                        <div>
+                <dt>Сведения о семье</dt>
+                <dd>Сведения внесены студентом. Учебный пример.</dd>
+            </div>
+            </dl>
+                                                                        <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="section" value="family" style="">
+                                <div class="form-field">
+        <label for="family-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="family-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <button class="button" type="submit">Отметить «Проверено»</button>
+                        </form>
+                                    </div>
+            </details>
+                    <details class="panel review-item">
+                <summary><strong>Воинский учёт</strong><span class="status filled">Заполнено</span></summary>
+                <div class="details-body">
+                        <dl class="data-list">
+                                        <div>
+                <dt>Статус воинского учёта</dt>
+                <dd>Не подлежит учёту</dd>
+            </div>
+                                <div>
+                <dt>Военкомат</dt>
+                <dd>—</dd>
+            </div>
+            </dl>
+                                                                        <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="section" value="military" style="">
+                                <div class="form-field">
+        <label for="military-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="military-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <button class="button" type="submit">Отметить «Проверено»</button>
+                        </form>
+                                    </div>
+            </details>
+            </div>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

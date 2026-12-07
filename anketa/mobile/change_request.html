@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Заявки на изменение · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="dashboard.html">Анкета</a>
+                                    <a href="change_request.html" aria-current="page">Заявки</a>
+                                                    <form action="#content" method="post" class="nav-logout" onsubmit="return false">
+                                                <button class="nav-logout-button" type="submit">Выйти</button>
+                    </form>
+                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+        <div class="page-heading">
+    <div><h1>Заявки на изменение</h1><p class="muted">Изменения в анкете подтверждает куратор.</p></div>
+</div>
+<div class="change-layout">
+    <section class="panel section-panel">
+        <h2>Новая заявка</h2>
+                <form method="post" action="#content" enctype="multipart/form-data" class="form-stack" novalidate="" onsubmit="return false">
+                        <div class="form-field">
+                <label for="document_type_id">Раздел анкеты</label>
+                <select id="document_type_id" name="document_type_id" class="form-select" aria-describedby="document-type-hint" required="">
+                    <option value="">Выберите раздел</option>
+                                            <option value="1" data-hint="Введите 11 цифр СНИЛС.">СНИЛС</option>
+                                            <option value="2" data-hint="Укажите серию и номер, дату выдачи, кем выдан и код подразделения.">Паспортные данные</option>
+                                            <option value="3" data-hint="Введите новое значение или «Нет».">Диагноз</option>
+                                            <option value="4" data-hint="Укажите «Нет», I, II, III или «Ребёнок-инвалид».">Группа инвалидности</option>
+                                            <option value="5" data-hint="Введите 16 цифр полиса.">Полис ОМС</option>
+                                    </select>
+                <small class="field-hint" id="document-type-hint" hidden=""></small>
+                            </div>
+                <div class="form-field">
+        <label for="old_value">Старые данные</label>
+                    <textarea class="form-control" id="old_value" name="old_value" aria-describedby="old_value-hint" required="" maxlength="900" rows="3" style=""></textarea>
+                <small id="old_value-hint" class="field-hint">Если значения в анкете нет, напишите «Нет данных».</small>            </div>
+                    <div class="form-field">
+        <label for="new_value">Новые данные</label>
+                    <textarea class="form-control" id="new_value" name="new_value" required="" maxlength="900" rows="3" style=""></textarea>
+                            </div>
+                    <div class="form-field">
+        <label for="reason">Причина изменения</label>
+                    <textarea class="form-control" id="reason" name="reason" required="" maxlength="1000" rows="3" style=""></textarea>
+                            </div>
+                <div class="form-field">
+                <label for="proof">Подтверждающий документ</label>
+                <input type="hidden" name="MAX_FILE_SIZE" value="10485760" style="">
+                <input id="proof" name="proof" class="form-control" type="file" accept=".pdf,.jpg,.jpeg,application/pdf,image/jpeg" aria-describedby="proof-hint" required="" style="">
+                <small id="proof-hint" class="field-hint">PDF или JPG, до 10 МБ</small>
+                            </div>
+            <button class="button" type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <section class="history" aria-labelledby="history-heading">
+        <h2 id="history-heading">Мои заявки</h2>
+                            <details class="history-item panel">
+                <summary>
+                    <span><strong>Группа инвалидности</strong><small>№7 · 05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>III</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+    </div>
+            </details>
+                    <details class="history-item panel">
+                <summary>
+                    <span><strong>Группа инвалидности</strong><small>№6 · 05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>II</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+    </div>
+            </details>
+                    <details class="history-item panel">
+                <summary>
+                    <span><strong>Группа инвалидности</strong><small>№5 · 05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>III</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+    </div>
+            </details>
+                    <details class="history-item panel">
+                <summary>
+                    <span><strong>Группа инвалидности</strong><small>№4 · 05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>II</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+    </div>
+            </details>
+                    <details class="history-item panel">
+                <summary>
+                    <span><strong>Диагноз</strong><small>№3 · 05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>Граничный объём</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Предел.jpg</a>
+    </div>
+            </details>
+                    <details class="history-item panel">
+                <summary>
+                    <span><strong>Паспортные данные</strong><small>№2 · 05.12.2026, 21:50</small></span>
+                    <span class="status rejected">Отклонено</span>
+                </summary>
+                <div class="details-body">    <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>00 00 000001</dd></div>
+        <div><dt>Новые данные</dt><dd>00 00 000002</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+                    <div><dt>Комментарий куратора</dt><dd>Проверьте номер документа.</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Справка.pdf</a>
+    </div>
+            </details>
+                    <nav class="pager" aria-label="Страницы списка">
+                <span aria-current="page">Страница 1 из 2</span>
+                    <a class="button button-secondary button-small" rel="next" href="change_request.html">Далее</a>
+            </nav>
+        </section>
+</div>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

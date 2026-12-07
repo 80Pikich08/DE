@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Заявки студентов · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="admin.html" aria-current="page">Заявки</a>
+                                    <a href="review.html">Анкеты студентов</a>
+                                                    <form action="#content" method="post" class="nav-logout" onsubmit="return false">
+                                                <button class="nav-logout-button" type="submit">Выйти</button>
+                    </form>
+                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+        <div class="page-heading">
+    <div><h1>Заявки студентов</h1><p class="muted">Панель куратора</p></div>
+    <a class="button button-secondary" href="review.html">Проверить анкеты</a>
+</div>
+
+<div class="status-totals" aria-label="Количество заявок по статусам">
+            <a href="admin.html" class="panel status-total">
+            <span class="status new">Новая</span>
+            <strong>5</strong>
+        </a>
+            <a href="admin.html" class="panel status-total">
+            <span class="status approved">Подтверждено</span>
+            <strong>1</strong>
+        </a>
+            <a href="admin.html" class="panel status-total">
+            <span class="status rejected">Отклонено</span>
+            <strong>1</strong>
+        </a>
+    </div>
+
+<section class="panel filter-panel" aria-label="Фильтры заявок">
+    <form method="get" action="#content" class="filter-form" onsubmit="return false">
+        <div class="form-field">
+            <label for="type">Раздел</label>
+            <select id="type" name="type" class="form-select">
+                <option value="0">Все разделы</option>
+                <option value="1">СНИЛС</option><option value="2">Паспортные данные</option><option value="3">Диагноз</option><option value="4">Группа инвалидности</option><option value="5">Полис ОМС</option>            </select>
+        </div>
+        <div class="form-field">
+            <label for="status">Статус</label>
+            <select id="status" name="status" class="form-select">
+                <option value="0">Все статусы</option>
+                <option value="1">Новая</option><option value="2">Подтверждено</option><option value="3">Отклонено</option>            </select>
+        </div>
+        <button class="button" type="submit">Показать</button>
+            </form>
+</section>
+
+<section class="admin-list" aria-label="Список заявок">
+            <p class="results-count">7 в списке</p>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№7</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Группа инвалидности</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>III</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                            <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="request_id" value="7" style="">
+                                <div class="form-field">
+        <label for="request-7-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="request-7-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <div class="actions">
+                                <button class="button" type="submit" name="decision" value="2">Подтвердить</button>
+                                <button class="button button-danger" type="submit" name="decision" value="3">Отклонить</button>
+                            </div>
+                        </form>
+                                    </div>
+            </details>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№6</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Группа инвалидности</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>II</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                            <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="request_id" value="6" style="">
+                                <div class="form-field">
+        <label for="request-6-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="request-6-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <div class="actions">
+                                <button class="button" type="submit" name="decision" value="2">Подтвердить</button>
+                                <button class="button button-danger" type="submit" name="decision" value="3">Отклонить</button>
+                            </div>
+                        </form>
+                                    </div>
+            </details>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№5</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Группа инвалидности</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>III</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                            <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="request_id" value="5" style="">
+                                <div class="form-field">
+        <label for="request-5-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="request-5-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <div class="actions">
+                                <button class="button" type="submit" name="decision" value="2">Подтвердить</button>
+                                <button class="button button-danger" type="submit" name="decision" value="3">Отклонить</button>
+                            </div>
+                        </form>
+                                    </div>
+            </details>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№4</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Группа инвалидности</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>II</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Подтверждение.jpg</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                            <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="request_id" value="4" style="">
+                                <div class="form-field">
+        <label for="request-4-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="request-4-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <div class="actions">
+                                <button class="button" type="submit" name="decision" value="2">Подтвердить</button>
+                                <button class="button button-danger" type="submit" name="decision" value="3">Отклонить</button>
+                            </div>
+                        </form>
+                                    </div>
+            </details>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№3</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Диагноз</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status new">Новая</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>Нет</dd></div>
+        <div><dt>Новые данные</dt><dd>Граничный объём</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Предел.jpg</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                            <form method="post" action="#content" class="form-stack" onsubmit="return false">
+                                                        <input type="hidden" name="request_id" value="3" style="">
+                                <div class="form-field">
+        <label for="request-3-curator_comment">Комментарий куратора</label>
+                    <textarea class="form-control" id="request-3-curator_comment" name="curator_comment" maxlength="500" rows="3" style=""></textarea>
+                            </div>
+                                <div class="actions">
+                                <button class="button" type="submit" name="decision" value="2">Подтвердить</button>
+                                <button class="button button-danger" type="submit" name="decision" value="3">Отклонить</button>
+                            </div>
+                        </form>
+                                    </div>
+            </details>
+                                <details class="admin-request panel">
+                <summary>
+                    <span class="request-id">№2</span>
+                    <span class="request-student"><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                    <span class="request-type"><strong>Паспортные данные</strong><small>05.12.2026, 21:50</small></span>
+                    <span class="status rejected">Отклонено</span>
+                </summary>
+                <div class="details-body">
+                        <dl class="data-list request-values">
+        <div><dt>Старые данные</dt><dd>00 00 000001</dd></div>
+        <div><dt>Новые данные</dt><dd>00 00 000002</dd></div>
+        <div><dt>Причина изменения</dt><dd>Уточнение данных для анкеты</dd></div>
+                    <div><dt>Комментарий куратора</dt><dd>Проверьте номер документа.</dd></div>
+            </dl>
+    <a class="document-link" href="#content">Скачать подтверждение · Справка.pdf</a>
+                        <a class="text-link" href="review-student.html">Открыть анкету студента</a>
+                                    </div>
+            </details>
+                    <nav class="pager" aria-label="Страницы списка">
+                <span aria-current="page">Страница 1 из 2</span>
+                    <a class="button button-secondary button-small" rel="next" href="admin.html">Далее</a>
+            </nav>
+    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

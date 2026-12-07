@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Моя анкета · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="dashboard.html" aria-current="page">Анкета</a>
+                                    <a href="change_request.html">Заявки</a>
+                                                    <form action="#content" method="post" class="nav-logout" onsubmit="return false">
+                                                <button class="nav-logout-button" type="submit">Выйти</button>
+                    </form>
+                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+
+        <div class="page-heading">
+    <div><h1>Моя анкета</h1><p class="muted">Анна Соколова</p></div>
+    <a class="button" href="change_request.html">Подать заявку <span class="action-arrow" aria-hidden="true"></span></a>
+</div>
+
+<section class="progress-panel" aria-labelledby="progress-heading">
+    <div class="progress-summary">
+        <div><h2 id="progress-heading">Заполнение анкеты</h2><p>Готово 5 из 5 разделов · проверено 1</p></div>
+        <strong>100%</strong>
+    </div>
+    <progress max="100" value="100" aria-label="Прогресс заполнения">100%</progress>
+</section>
+
+<div class="profile-layout">
+    <nav class="section-nav" aria-label="Разделы анкеты">
+                    <a class="section-item selected" href="dashboard.html" aria-current="page">
+                <span><strong>Личные данные</strong><small>Контакты, группа, СНИЛС и ИНН</small></span>
+                <span class="status reviewed">Проверено</span>
+            </a>
+                    <a class="section-item" href="dashboard.html">
+                <span><strong>Паспорт</strong><small>Серия, номер и сведения о выдаче</small></span>
+                <span class="status filled">Заполнено</span>
+            </a>
+                    <a class="section-item" href="dashboard.html">
+                <span><strong>Здоровье</strong><small>Полис ОМС, диагноз и инвалидность</small></span>
+                <span class="status filled">Заполнено</span>
+            </a>
+                    <a class="section-item" href="dashboard.html">
+                <span><strong>Семья</strong><small>Состав семьи и контакты для связи</small></span>
+                <span class="status filled">Заполнено</span>
+            </a>
+                    <a class="section-item" href="dashboard.html">
+                <span><strong>Воинский учёт</strong><small>Статус учёта и военкомат</small></span>
+                <span class="status filled">Заполнено</span>
+            </a>
+            </nav>
+
+    <section id="section" class="panel section-panel">
+        <div class="section-heading">
+            <h2>Личные данные</h2>
+            <span class="status reviewed">Проверено</span>
+        </div>
+                                <dl class="data-list">
+                    <div><dt>ФИО</dt><dd>Анна Соколова</dd></div>
+            <div><dt>Телефон</dt><dd>8(900)123-45-67</dd></div>
+            <div><dt>Электронная почта</dt><dd>anna@example.test</dd></div>
+                                        <div>
+                <dt>Дата рождения</dt>
+                <dd>14.02.2007</dd>
+            </div>
+                                <div>
+                <dt>Учебная группа</dt>
+                <dd>ИС-21</dd>
+            </div>
+                                <div>
+                <dt>СНИЛС</dt>
+                <dd>00000000101</dd>
+            </div>
+                                <div>
+                <dt>ИНН</dt>
+                <dd>000000000001</dd>
+            </div>
+                                <div>
+                <dt>Адрес регистрации</dt>
+                <dd>Учебная улица, 1</dd>
+            </div>
+            </dl>
+                                <div class="comment-panel"><strong>Комментарий куратора</strong><p>Личные данные сверены.</p></div>
+                        <form method="post" action="#content" class="form-stack" novalidate="" onsubmit="return false">
+                                <input type="hidden" name="action" value="comment" style="">
+                    <div class="form-field">
+        <label for="student_comment">Ваш комментарий по разделу</label>
+                    <textarea class="form-control" id="student_comment" name="student_comment" required="" maxlength="500" rows="3" style="">Спасибо, данные актуальны.</textarea>
+                            </div>
+                    <button class="button button-secondary" type="submit">Сохранить комментарий</button>
+            </form>
+            </section>
+</div>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

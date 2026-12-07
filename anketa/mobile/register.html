@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Регистрация · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="index.html">Главная</a>
+                                    <a href="login.html">Вход</a>
+                                    <a href="register.html" aria-current="page">Регистрация</a>
+                                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+        <div class="auth-layout">
+    <section class="panel auth-panel">
+        <h1>Регистрация</h1>
+        <p class="muted">Все поля обязательны.</p>
+        <form method="post" action="#content" class="form-stack" novalidate="" onsubmit="return false">
+                            <div class="form-field">
+        <label for="full_name">ФИО</label>
+                    <input class="form-control" type="text" id="full_name" name="full_name" required="" maxlength="150" autocomplete="name" value="" style="">
+                            </div>
+                <div class="field-grid">
+                    <div class="form-field">
+        <label for="login">Логин</label>
+                    <input class="form-control" type="text" id="login" name="login" aria-describedby="login-hint" required="" maxlength="50" autocomplete="username" value="" style="">
+                <small id="login-hint" class="field-hint">Минимум 6 латинских букв или цифр</small>            </div>
+                        <div class="form-field">
+        <label for="password">Пароль</label>
+                    <input class="form-control" type="password" id="password" name="password" aria-describedby="password-hint" required="" maxlength="72" autocomplete="new-password" value="" style="">
+                <small id="password-hint" class="field-hint">Минимум 8 символов</small>            </div>
+                        <div class="form-field">
+        <label for="phone">Телефон</label>
+                    <input class="form-control" type="tel" id="phone" name="phone" required="" maxlength="15" autocomplete="tel" value="" data-phone-mask="" placeholder="8(900)123-45-67" style="">
+                            </div>
+                        <div class="form-field">
+        <label for="email">Электронная почта</label>
+                    <input class="form-control" type="email" id="email" name="email" required="" maxlength="255" autocomplete="email" value="" style="">
+                            </div>
+                </div>
+            <button class="button" type="submit">Зарегистрироваться</button>
+        </form>
+        <a class="auth-switch" href="login.html">Уже зарегистрированы? Войти</a>
+    </section>
+    <div class="auth-picture" aria-hidden="true"><img src="../assets/room-3.webp" alt=""></div>
+</div>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

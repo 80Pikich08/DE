@@ -1,0 +1,12 @@
+/*
+!/.gitignore
+!/korochki/
+!/korochki-api/
+!/anketa/
+
+.env
+.env.*
+*.log
+.DS_Store
+uploads/
+backups/

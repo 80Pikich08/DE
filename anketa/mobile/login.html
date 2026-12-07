@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Вход · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="index.html">Главная</a>
+                                    <a href="login.html" aria-current="page">Вход</a>
+                                    <a href="register.html">Регистрация</a>
+                                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+
+        <div class="auth-layout">
+    <section class="panel auth-panel">
+        <h1>Вход</h1>
+        <p class="muted">Войдите, чтобы открыть личный кабинет.</p>
+                <form method="post" action="#content" class="form-stack" novalidate="" onsubmit="return false">
+                            <div class="form-field">
+        <label for="login">Логин</label>
+                    <input class="form-control" type="text" id="login" name="login" required="" maxlength="50" autocomplete="username" value="" style="">
+                            </div>
+                    <div class="form-field">
+        <label for="password">Пароль</label>
+                    <input class="form-control" type="password" id="password" name="password" required="" autocomplete="current-password" value="" style="">
+                            </div>
+                <button class="button" type="submit">Войти</button>
+        </form>
+        <a class="auth-switch" href="register.html">Еще не зарегистрированы? Регистрация</a>
+    </section>
+    <div class="auth-picture" aria-hidden="true"><img src="../assets/room-2.webp" alt=""></div>
+</div>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

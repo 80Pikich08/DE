@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Главная · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="index.html" aria-current="page">Главная</a>
+                                    <a href="login.html">Вход</a>
+                                    <a href="register.html">Регистрация</a>
+                                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+        <section class="hero">
+    <div class="hero-copy">
+        <p class="intro-label">Личный кабинет техникума</p>
+        <h1>Анкета<br class="hero-break"> студента</h1>
+        <p class="hero-description">Заполняйте анкету, следите за проверкой и отправляйте изменения куратору.</p>
+        <div class="actions">
+                            <a class="button" href="register.html">Создать аккаунт <span class="action-arrow" aria-hidden="true"></span></a>
+                <a class="button button-secondary" href="login.html">Войти</a>
+                    </div>
+    </div>
+
+    <div id="portal-slider" class="carousel slide portal-slider pointer-event" aria-label="Фотографии техникума" data-bs-interval="5000">
+        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                    <img src="../assets/room-1.webp" alt="Аудитория с интерактивной доской" width="900" height="560" fetchpriority="high">
+                </div>
+                            <div class="carousel-item">
+                    <img src="../assets/room-2.webp" alt="Компьютерный класс" width="900" height="560">
+                </div>
+                            <div class="carousel-item">
+                    <img src="../assets/room-3.webp" alt="Учебная аудитория" width="900" height="560">
+                </div>
+                    </div>
+        <div class="slider-bar">
+            <span>Учебные аудитории</span>
+            <div class="slider-buttons">
+                <button type="button" class="slider-pause" aria-label="Пауза" aria-pressed="false"><span aria-hidden="true"></span></button>
+                <button type="button" class="slider-arrow previous" data-bs-target="#portal-slider" data-bs-slide="prev" aria-label="Предыдущий слайд"><span aria-hidden="true"></span></button>
+                <button type="button" class="slider-arrow next" data-bs-target="#portal-slider" data-bs-slide="next" aria-label="Следующий слайд"><span aria-hidden="true"></span></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="home-details" aria-label="Возможности портала">
+    <article><span class="feature-icon icon-form" aria-hidden="true"></span><h2>Пять разделов</h2><p>Личные данные, паспорт, здоровье, семья и воинский учёт.</p></article>
+    <article><span class="feature-icon icon-check" aria-hidden="true"></span><h2>Проверка куратором</h2><p>Смотрите прогресс и оставляйте комментарии к проверенным разделам.</p></article>
+    <article><span class="feature-icon icon-edit" aria-hidden="true"></span><h2>Изменение данных</h2><p>Подайте заявку и приложите подтверждающий документ.</p></article>
+</section>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>

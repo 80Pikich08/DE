@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#f5f5ed">
+        <title>Анкеты студентов · Анкета студента</title>
+        <link rel="stylesheet" href="../vendor/bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../vendor/bootstrap/bootstrap.bundle.min.js" defer=""></script>
+        <script src="../js/app.js" defer=""></script>
+    </head>
+    <body>
+    <a class="skip-link" href="#content">К содержанию</a>
+    <header class="site-header">
+        <div class="page-width site-bar">
+            <a class="brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span>Анкета студента</span>
+            </a>
+            <button class="menu-button" type="button" aria-label="Меню" aria-controls="site-nav" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="site-nav" class="site-nav" aria-label="Основная навигация">
+                                    <a href="admin.html">Заявки</a>
+                                    <a href="review.html" aria-current="page">Анкеты студентов</a>
+                                                    <form action="#content" method="post" class="nav-logout" onsubmit="return false">
+                                                <button class="nav-logout-button" type="submit">Выйти</button>
+                    </form>
+                            </nav>
+        </div>
+    </header>
+    <main id="content" class="page-width">
+            <div class="page-heading"><div><h1>Анкеты студентов</h1><p class="muted">Проверка заполненных разделов</p></div></div>
+    <section class="panel filter-panel" aria-label="Поиск студента">
+        <form class="filter-form student-filter" method="get" action="#content" onsubmit="return false">
+                <div class="form-field">
+        <label for="q">ФИО или учебная группа</label>
+                    <input class="form-control" type="search" id="q" name="q" maxlength="100" value="" style="">
+                            </div>
+                <button class="button" type="submit">Найти</button>
+        </form>
+    </section>
+    <section class="students-list" aria-label="Список студентов">
+                            <a class="panel student-item" href="review-student.html">
+                <span><strong>Анна Соколова</strong><small>ИС-21</small></span>
+                <span class="status filled">Проверено 0 из 5</span>
+                <span class="item-arrow action-arrow" aria-hidden="true"></span>
+            </a>
+                    <a class="panel student-item" href="review-student.html">
+                <span><strong>Илья Волков</strong><small>student002</small></span>
+                <span class="status filled">Проверено 0 из 5</span>
+                <span class="item-arrow action-arrow" aria-hidden="true"></span>
+            </a>
+                    </section>
+    </main>
+    <footer class="site-footer">
+        <div class="page-width footer-bar">
+            <span>Анкета студента</span>
+            <span>Портал техникума</span>
+        </div>
+    </footer>
+
+
+    </body></html>
